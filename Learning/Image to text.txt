@@ -1,0 +1,8 @@
+2. Image to Text :
+
+OCR = Optical Character Recognition
+
+It converts images to the text . While pdf contains scanned images . The text is inside the image .
+ Libraries used : pytesseract and pillow 
+
+ 

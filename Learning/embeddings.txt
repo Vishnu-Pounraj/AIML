@@ -1,0 +1,5 @@
+5.Embeddings : 
+
+Ai can understand numbrers not a text.
+
+Libraries : sentence-transformers , langchain-huggingface

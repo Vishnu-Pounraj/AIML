@@ -1,0 +1,4 @@
+1. Pdf extraction using python .
+
+Read the pdf file and extract the text from it .
+libraries used PyMuPDF
