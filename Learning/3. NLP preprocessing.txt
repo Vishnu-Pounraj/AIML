@@ -1,5 +1,0 @@
-3. NLP preprocessing
-
-cleaning the text . to make cleanrd data.
-
-libraries: nltk

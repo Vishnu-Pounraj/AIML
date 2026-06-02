@@ -1,9 +1,0 @@
-4. Text chunking :
-
-Spilt the large data into to small chunks .
-
-improves retreival
-
-already comes with langchain 
-
-libraries  : langchain 
